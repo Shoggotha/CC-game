@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#fff3dc" />
+    <title>Cece Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="menu" class="screen menu">
+      <h1 class="menu-title">Cece Game</h1>
+      <div class="menu-grid">
+        <button class="game-tile" data-game="playdough" aria-label="Play-Dough">
+          <canvas class="tile-art" data-game="playdough"></canvas>
+          <span class="tile-label">Play-Dough</span>
+        </button>
+        <button class="game-tile" data-game="coloring" aria-label="Coloring Book">
+          <canvas class="tile-art" data-game="coloring"></canvas>
+          <span class="tile-label">Coloring Book</span>
+        </button>
+        <button class="game-tile" data-game="race" aria-label="T-Rex Jungle Race">
+          <canvas class="tile-art" data-game="race"></canvas>
+          <span class="tile-label">T-Rex Race</span>
+        </button>
+        <button class="game-tile" data-game="snow" aria-label="Marshmallow's Snowy Beach Adventure">
+          <canvas class="tile-art" data-game="snow"></canvas>
+          <span class="tile-label">Marshmallow</span>
+        </button>
+      </div>
+    </main>
+
+    <section id="playdough" class="screen playdough hidden">
+      <canvas class="pd-canvas"></canvas>
+      <div class="pd-left">
+        <div class="pd-home"></div>
+        <div class="pd-families"></div>
+      </div>
+      <div class="pd-molds"></div>
+      <div class="pd-tools"></div>
+      <div class="pd-colors"></div>
+      <div class="pd-flash"></div>
+      <div class="pd-scenes hidden">
+        <div class="scenes-close"></div>
+        <div class="scene-grid"></div>
+      </div>
+      <div class="pd-gallery hidden">
+        <div class="gallery-close"></div>
+        <div class="gallery-empty"></div>
+        <div class="gallery-grid"></div>
+        <div class="gallery-viewer hidden">
+          <div class="viewer-back"></div>
+          <img alt="A play-dough picture" />
+        </div>
+      </div>
+    </section>
+
+    <section id="race" class="screen race hidden">
+      <canvas class="rc-canvas"></canvas>
+      <div class="rc-home"></div>
+      <div class="rc-hud">
+        <div class="rc-timer">0:00.0</div>
+        <div class="rc-best"></div>
+        <div class="rc-progress"><div class="rc-progress-dino"></div></div>
+      </div>
+      <div class="rc-count hidden">3</div>
+      <div class="rc-controls"></div>
+      <div class="rc-finish hidden">
+        <div class="rc-finish-card">
+          <div class="rc-finish-title">Finish!</div>
+          <div class="rc-final">0:00.0</div>
+          <div class="rc-final-best"></div>
+          <div class="rc-again"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="snow" class="screen snow hidden">
+      <canvas class="sn-canvas"></canvas>
+      <div class="sn-home"></div>
+      <div class="sn-controls"></div>
+      <div class="sn-again hidden"></div>
+    </section>
+
+    <section id="coloring" class="screen coloring hidden">
+      <canvas class="cb-canvas"></canvas>
+      <div class="cb-left">
+        <div class="cb-home"></div>
+        <div class="cb-tools"></div>
+      </div>
+      <div class="cb-right"></div>
+      <div class="cb-colors"></div>
+      <div class="pd-flash cb-flash"></div>
+      <div class="cb-pages hidden">
+        <div class="cb-pages-close"></div>
+        <div class="cb-page-grid scene-grid"></div>
+      </div>
+      <div class="cb-book hidden">
+        <div class="cb-book-close"></div>
+        <div class="cb-book-prev"></div>
+        <div class="cb-book-cover">
+          <div class="cb-book-sheet"><img class="cb-book-page" alt="A colored page" /></div>
+          <div class="cb-book-empty"></div>
+        </div>
+        <div class="cb-book-next"></div>
+        <div class="cb-book-count"></div>
+      </div>
+    </section>
+
+    <noscript>This game needs JavaScript turned on.</noscript>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
