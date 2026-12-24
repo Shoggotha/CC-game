@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Cece Game icon</title>
+  </head>
+  <body style="background: #eee; font-family: system-ui, sans-serif">
+    <p>The Cece Game home-screen icon at each size the game uses. Serve <code>web/</code> and open this page; save each canvas as <code>icons/icon-&lt;size&gt;.png</code>.</p>
+    <div id="icons"></div>
+    <script type="module">
+      import { drawAppIcon } from '../js/app_icon.js';
+      for (const size of [180, 192, 512]) {
+        const c = document.createElement('canvas');
+        c.width = size;
+        c.height = size;
+        c.dataset.size = String(size);
+        c.style.margin = '8px';
+        drawAppIcon(c.getContext('2d'), size);
+        document.getElementById('icons').append(c);
+      }
+      window.__iconsReady = true;
+    </script>
+  </body>
+</html>

@@ -8,7 +8,7 @@ The games are Play-Dough, the Coloring Book, the T-Rex Jungle Race and Marshmall
 
 ## Where this comes from
 
-This repository publishes a copy of `projects/cece_game/web/` from the DevOpSys repository, where the games are designed, built and reviewed. Change the games there, then copy the folder here. This copy is from DevOpSys `main` at `1c800d755`.
+This repository publishes a copy of `projects/cece_game/web/` from the DevOpSys repository, where the games are designed, built and reviewed. Change the games there, then copy the folder here. This copy is from DevOpSys `main` at `f6d8a0f86`.
 
 ## Run it locally
 

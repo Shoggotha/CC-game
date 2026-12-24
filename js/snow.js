@@ -229,7 +229,7 @@ export function drawShell(g, id, color, x, y, size, alpha = 1) {
  * A lion standing with feet at (x, y), `h` tall. Marshmallow wears his winter
  * outfit; the friends wear only a scarf.
  */
-function drawLion(g, x, y, h, o = {}) {
+export function drawLion(g, x, y, h, o = {}) {
   const s = h / 10;
   const outfit = o.outfit !== false;
   const mane = o.mane || LION.mane;
